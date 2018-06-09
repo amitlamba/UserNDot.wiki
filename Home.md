@@ -10,7 +10,7 @@ UserNDot helps you know your users better, and help communicate with them better
 
 ### Detailed User Profiles
 Know Details and actions of your users, at one place in milliseconds.
-[More](/user_profile)
+[More](User-Profile)
 
 ### Data across devices
 Get all the activities of your users using multiple devices at a single place
