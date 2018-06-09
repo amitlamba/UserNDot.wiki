@@ -3,6 +3,8 @@
 
 > Product Description of UserNDot.
 
+***
+
 UserNDot helps you know your users better, and help communicate with them better. With UserNDot you could keep your users engaged like never before, and would be able to increase the user retention ratio.
 
 ## Any User Insight at any time
