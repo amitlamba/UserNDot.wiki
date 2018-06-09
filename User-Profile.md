@@ -1,7 +1,7 @@
 # Detailed User Profile
 **User profile** section Of UserNDot contains the User specific information of the user of the integrated application.
 
-[Back to Main Page](..)
+[Back to Main Page](home)
 
 ## Single point to inspect user profiles
 With this feature, you could inspect every minute details tracked corresponding to a user.
